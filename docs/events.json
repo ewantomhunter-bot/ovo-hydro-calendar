@@ -5,7 +5,7 @@
     "end": "2026-11-30T21:30:00+00:00",
     "url": "https://www.ovohydro.com/events/detail/placebo",
     "timing_source": "published_doors_time",
-    "source_text": "Mon 30 Nov 2026 Buy Tickets Door time 6.30pm Event times TBA",
+    "source_text": "Mon 30 Nov 2026 Buy Tickets Door time 6.30pm Start time 7:45PM End time 10:30PM",
     "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-Placebo-a2c203e662.png",
     "listing_status": "",
     "script_version": "9.1.1",
@@ -17,7 +17,7 @@
     "end": "2026-12-01T21:30:00+00:00",
     "url": "https://www.ovohydro.com/events/detail/ub40-ft-ali-campbell",
     "timing_source": "published_doors_time",
-    "source_text": "Tue 01 Dec 2026 Buy Tickets Door time 18.30 Event times TBA",
+    "source_text": "Tue 01 Dec 2026 Buy Tickets Door time 18.30 DJ STXYLO: 19:00 (30 mins) KATCHAFIRE: 19:30 (60 mins) UB40: 21:00 - 22:45",
     "artwork_url": "https://www.sec.co.uk/assets/img/ub40-1180x640-6475a21779.jpg",
     "listing_status": "",
     "script_version": "9.1.1",
@@ -468,6 +468,18 @@
     "source": "visible_current_ovo_listing"
   },
   {
+    "title": "Deep Purple (Reschedule)",
+    "start": "2027-02-24T18:00:00+00:00",
+    "end": "2027-02-24T21:00:00+00:00",
+    "url": "https://www.ovohydro.com/events/detail/deep-purple-2027",
+    "timing_source": "published_doors_time",
+    "source_text": "Wed 24 Feb 2027 Buy Tickets Door time 6pm Event times TBA",
+    "artwork_url": "https://www.sec.co.uk/assets/img/Deep-Purple-1180x664-cb39eacc70.png",
+    "listing_status": "Rescheduled",
+    "script_version": "9.1.1",
+    "source": "visible_current_ovo_listing"
+  },
+  {
     "title": "N-Dubz",
     "start": "2027-02-25T18:30:00+00:00",
     "end": "2027-02-25T21:30:00+00:00",
@@ -798,8 +810,20 @@
     "url": "https://www.ovohydro.com/events/detail/teddy-swims-2027",
     "timing_source": "published_doors_time",
     "source_text": "Tue 13 Apr 2027 Buy Tickets Door time 6.30pm Event times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-teddy-swims-1-c9ec9c7a75.png",
-    "listing_status": "",
+    "artwork_url": "https://www.sec.co.uk/assets/img/Teddy-Swims-1180x664-c91f378f12.png",
+    "listing_status": "Extra Date Added",
+    "script_version": "9.1.1",
+    "source": "visible_current_ovo_listing"
+  },
+  {
+    "title": "Teddy Swims",
+    "start": "2027-04-14T18:30:00+01:00",
+    "end": "2027-04-14T21:30:00+01:00",
+    "url": "https://www.ovohydro.com/events/detail/teddy-swims-2027",
+    "timing_source": "published_doors_time",
+    "source_text": "Wed 14 Apr 2027 Buy Tickets Door time 6.30pm Event times TBA",
+    "artwork_url": "https://www.sec.co.uk/assets/img/Teddy-Swims-1180x664-c91f378f12.png",
+    "listing_status": "Extra Date Added",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
   },
@@ -1039,6 +1063,18 @@
     "timing_source": "published_doors_time",
     "source_text": "Wed 02 June 2027 Buy Tickets Door time 18.30 Event times TBA",
     "artwork_url": "https://www.sec.co.uk/assets/img/Greta-Van-Fleet-Glasgow-T1180-x-664-4738252cdf.jpg",
+    "listing_status": "",
+    "script_version": "9.1.1",
+    "source": "visible_current_ovo_listing"
+  },
+  {
+    "title": "The Smashing Pumpkins",
+    "start": "2027-06-03T18:30:00+01:00",
+    "end": "2027-06-03T21:30:00+01:00",
+    "url": "https://www.ovohydro.com/events/detail/smashing-pumpkins",
+    "timing_source": "published_doors_time",
+    "source_text": "Thu 03 June 2027 On Sale Soon Door time 6.30pm Event times TBA",
+    "artwork_url": "https://www.sec.co.uk/assets/img/Smashing-Pumplins-1180x664-bcc90b168c.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
@@ -1302,7 +1338,7 @@
     "url": "https://www.ovohydro.com/events/detail/the-australian-pink-floyd-2027",
     "timing_source": "published_doors_time",
     "source_text": "Sat 27 Nov 2027 On Sale Soon Door time 6.30pm Event times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-australian-pink-floyd-fb365ebbf7.png",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-australian-pink-floyd-1-7113720fd8.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
