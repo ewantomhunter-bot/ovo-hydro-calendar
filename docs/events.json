@@ -1,23 +1,11 @@
 [
   {
-    "title": "Bloc Party & Interpol",
-    "start": "2026-12-02T18:00:00+00:00",
-    "end": "2026-12-02T21:00:00+00:00",
-    "url": "https://www.ovohydro.com/events/detail/bloc-party-and-interpol",
-    "timing_source": "published_doors_time",
-    "source_text": "Wed 02 Dec 2026 Buy Tickets Door time 6.00pm Start time 6:30PM End time 10:30PM",
-    "artwork_url": "https://www.sec.co.uk/assets/img/blocinterpol-1180x664-d039d5503d.jpg",
-    "listing_status": "",
-    "script_version": "9.1.1",
-    "source": "visible_current_ovo_listing"
-  },
-  {
     "title": "Pete Tong Presents Ibiza Classics",
     "start": "2026-12-03T18:30:00+00:00",
     "end": "2026-12-03T21:30:00+00:00",
     "url": "https://www.ovohydro.com/events/detail/pete-tong-presents-ibiza-classics-2026",
     "timing_source": "published_doors_time",
-    "source_text": "Thu 03 Dec 2026 Buy Tickets Door time 18.30 Event times TBA",
+    "source_text": "Thu 03 Dec 2026 Buy Tickets Door time 18.30 Start time 7:00PM End time 10:30PM",
     "artwork_url": "https://www.sec.co.uk/assets/img/PeteTong_Socials__Glasg_FullLineUp_x4_1180x664-b3b4cd64bf.jpg",
     "listing_status": "",
     "script_version": "9.1.1",
@@ -29,7 +17,7 @@
     "end": "2026-12-05T21:30:00+00:00",
     "url": "https://www.ovohydro.com/events/detail/blossoms",
     "timing_source": "published_doors_time",
-    "source_text": "Sat 05 Dec 2026 Buy Tickets Door time 6.30pm Event times TBA",
+    "source_text": "Sat 05 Dec 2026 Buy Tickets Door time 6.30pm Start time 7:30PM End time 10:30PM",
     "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-blossoms-e62967210c.png",
     "listing_status": "",
     "script_version": "9.1.1",
@@ -181,18 +169,6 @@
   },
   {
     "title": "Ice Hockey at the Hydro",
-    "start": "2026-12-30T13:30:00+00:00",
-    "end": "2026-12-30T16:30:00+00:00",
-    "url": "https://www.ovohydro.com/events/detail/ice-hockey-at-the-hydro",
-    "timing_source": "published_doors_time",
-    "source_text": "Wed 30 Dec 2026 Dundee Stars (H) vs Fife Flyers (A) - CANCELLED Buy Tickets Door time 1.30pm Event Times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-ice-hockey-updated-4f1996f799.png",
-    "listing_status": "",
-    "script_version": "9.1.1",
-    "source": "visible_current_ovo_listing"
-  },
-  {
-    "title": "Ice Hockey at the Hydro",
     "start": "2026-12-30T18:00:00+00:00",
     "end": "2026-12-30T21:00:00+00:00",
     "url": "https://www.ovohydro.com/events/detail/ice-hockey-at-the-hydro",
@@ -306,7 +282,7 @@
     "url": "https://www.ovohydro.com/events/detail/strictly-come-dancing-live-2027",
     "timing_source": "published_doors_time",
     "source_text": "Fri 29 Jan 2027 Buy Tickets Door time 6.30pm Event Times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-Strictly-Come-Dancing-1-082f06da06.png",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-strictly-2-66332d6695.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
@@ -318,7 +294,7 @@
     "url": "https://www.ovohydro.com/events/detail/strictly-come-dancing-live-2027",
     "timing_source": "published_doors_time",
     "source_text": "Sat 30 Jan 2027 Buy Tickets Door time 1:30pm Event Times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-Strictly-Come-Dancing-1-082f06da06.png",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-strictly-2-66332d6695.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
@@ -330,7 +306,7 @@
     "url": "https://www.ovohydro.com/events/detail/strictly-come-dancing-live-2027",
     "timing_source": "published_doors_time",
     "source_text": "Sat 30 Jan 2027 Buy Tickets Door time 6.30pm Event Times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-Strictly-Come-Dancing-1-082f06da06.png",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-strictly-2-66332d6695.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
@@ -342,7 +318,7 @@
     "url": "https://www.ovohydro.com/events/detail/strictly-come-dancing-live-2027",
     "timing_source": "published_doors_time",
     "source_text": "Sun 31 Jan 2027 Buy Tickets Door time 12.30pm Event Times TBA",
-    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-Strictly-Come-Dancing-1-082f06da06.png",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-strictly-2-66332d6695.png",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
@@ -744,6 +720,18 @@
     "source": "visible_current_ovo_listing"
   },
   {
+    "title": "Franky Rizardo",
+    "start": "2027-04-04T17:00:00+01:00",
+    "end": "2027-04-04T20:00:00+01:00",
+    "url": "https://www.ovohydro.com/events/detail/franky-rizardo",
+    "timing_source": "published_doors_time",
+    "source_text": "Sun 04 Apr 2027 On Sale Soon Door time 5pm Event times TBA",
+    "artwork_url": "https://www.sec.co.uk/assets/img/1180-x-664-franky-rizardo-bbd832d412.png",
+    "listing_status": "",
+    "script_version": "9.1.1",
+    "source": "visible_current_ovo_listing"
+  },
+  {
     "title": "The Wiggles' Sparkle! BIG SHOW",
     "start": "2027-04-07T09:30:00+01:00",
     "end": "2027-04-07T12:30:00+01:00",
@@ -1087,6 +1075,18 @@
     "timing_source": "published_doors_time",
     "source_text": "Sat 03 July 2027 Buy Tickets Door time 6.30pm Event times TBA",
     "artwork_url": "https://www.sec.co.uk/assets/img/scorpions-1180x664-8f823ad0af.jpg",
+    "listing_status": "",
+    "script_version": "9.1.1",
+    "source": "visible_current_ovo_listing"
+  },
+  {
+    "title": "Slayyyter: wor$t man in the world tour",
+    "start": "2027-09-21T19:30:00+01:00",
+    "end": "2027-09-21T22:30:00+01:00",
+    "url": "https://www.ovohydro.com/events/detail/slayyyter",
+    "timing_source": "estimated_19_30",
+    "source_text": "Tue 21 Sep 2027 On Sale Soon Event times TBA",
+    "artwork_url": "https://www.sec.co.uk/assets/img/slayyyter-1180x664-ff2704f192.jpg",
     "listing_status": "",
     "script_version": "9.1.1",
     "source": "visible_current_ovo_listing"
